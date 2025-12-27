@@ -1,0 +1,15 @@
+# Основные библиотеки для детекции животных
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Для работы с изображениями
+scikit-image>=0.21.0
+
+# Опционально для Jupyter
+jupyter>=1.0.0
+ipywidgets>=8.0.0
